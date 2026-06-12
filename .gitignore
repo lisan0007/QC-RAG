@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg-link
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Sensitive runtime data — keep code, not personal data
+# The reference CSV has real annotation data; keep it out of git.
+# Learned data sidecars (QC-RAG-Learned.*) contain user interactions.
+# Feedback and stats contain sensitive NLP corrections.
+# All of these live in ~/Downloads/ by default, so they wouldn't be
+# committed anyway — but guard here in case someone moves them in.
+*.csv
+*.jsonl
+QC-RAG-Learned.*
+QC-RAG-Feedback.*
+QC-RAG-Stats.json
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
